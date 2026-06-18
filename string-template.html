@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String template</title>
+</head>
+<body>
+    <script>
+        // Biar ga ush ribet-ribet lagi pake concate, hanya menggunakan backtik(``)
+        const name = "Mogu ogu";
+        const firstName= "Mogu";
+        const lastName= "ogu";
+        const template = `Name: ${name}`;
+        const namaLengkap = `Name: ${firstName} ${lastName}`;
+
+        console.info(template);
+        console.info(namaLengkap);
+
+        // Expression di string template
+        const nilai = 50;
+        const template2 = `Name: ${name}, Lulus : ${nilai > 70}`;
+
+        console.info(template2)
+
+        // Multiline string
+        const multiline = `Nama saya Mogu,
+Sekarang kerja,
+Sering juga tidur, jarang bikin konten`;
+
+        document.writeln("<pre>");
+        document.writeln(multiline)
+        document.writeln("</pre>");
+
+    </script>
+</body>
+</html>
