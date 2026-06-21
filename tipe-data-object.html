@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipe data object</title>
+</head>
+<body>
+    <script>
+        // Object menggunakan property / attribute
+        const orang = {}; // Object kosong
+
+        orang["nama"] =  "Mogu";
+        orang["umur"] = 21;
+        orang["alamat"] = "Jakarta";
+
+        console.table(orang);
+        delete orang["alamat"];
+        console.table(orang);
+
+
+        // Mengakses object: 
+        console.info(`Nama: ${orang.nama}`);
+    </script>
+</body>
+</html>

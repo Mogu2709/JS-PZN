@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIPE DATA ARRAY</title>
+</head>
+<body>
+    <script>
+        let arrayKosong = [];
+        let arrayNama = ["Mogu", "Ogu", "Oga", "Agi", 1, true, NaN]; // Bisa mencampur banyak tipe data lain
+
+        document.writeln(`<p>${arrayNama}</p>`);
+
+        // Menambahkan array
+        const names = []; // ["Mogu", "Asep", "Leon", "Ujang", "Kijang"] | lenght = 5
+        names.push("Mogu");
+        names.push("Asep", "Leon", "Ujang", "Kijang");
+
+        console.table(names);
+        console.info(names.length); // Mengetahui panjang array
+        console.info(names[1]); //  Mengetahui isi data berdasarkan index
+
+        console.info(names[2] = "Ashley"); // Mengubah value berdasarkan index (Leon -> Ashley)
+        console.table(names);
+        
+        console.info(delete names[2]); // Menghapus value dalam array (Ashley);
+        console.table(names); // Index akan tetap ada, cuman value nya aja yang hilang. jadi masih bisa dipakai
+
+    </script>
+</body>
+</html>

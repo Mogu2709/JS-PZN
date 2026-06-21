@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konversi tipe-data</title>
+</head>
+<body>
+    <script>
+        const value1 = parseInt("1"); // string to number
+        const value2 = 2;
+        const sum = value1 + value2;
+
+        document.writeln(`${sum}`);
+
+        // konversi tipe data lainnya
+        document.writeln(`<p>${parseInt('1.1')}</p>`); // dibulatkan kebawah
+        document.writeln(`<p>${parseFloat('1.1')}</p>`); // float
+        document.writeln(`<p>${Number('1.1')}</p>`) //
+
+        // To string
+        const a = 1;
+        const b = 1;
+        const total = a.toString() + b.toString();
+        document.writeln(`<p>${total}</p>`);
+
+        // ==================== NAN =====================
+
+        // NaN (Not a Number) - Hasil yang dikeluarkan ketika data nya tidak valid;
+        document.writeln(`<p>${parseInt('salah')}</p>`) // NaN
+
+        // (JS akan ngecheck satu-satu, dari mulai value didepannya.jika value depannya valid maka value yang tidak valid tidak akan ditampilkan)
+        document.writeln(`<p>${parseFloat('1.1text')}</p>`); // 1.1 
+
+        // Number -> tidak mentolelir kesalahan sedikitpun
+        document.writeln(`<p>${Number('1.salah')}</p>`); // NaN
+        document.writeln(`<p>${Number('1')}</p>`); // 1
+
+        // OPERASI PADA NaN
+        const first = Number('Salah') // NaN 
+        const totalNumber = first + 100;
+        document.writeln(`<p>${totalNumber}</p>`); // 1
+
+        // FUNCTION isNaN() -> Check apakah NaN atau tidak
+        document.writeln(`<p>${isNaN(NaN)}</p>`); // 1
+
+
+
+    </script>
+</body>
+</html>
